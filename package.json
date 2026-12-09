@@ -9,6 +9,7 @@
     "lint": "eslint . --fix",
     "prettier": "prettier --write .",
     "commit": "git add . && cz",
+    "release": "node .release.cjs",
     "preview": "vite preview"
   },
   "config": {
