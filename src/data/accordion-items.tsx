@@ -1,7 +1,7 @@
 import {
-  BracketsPurple,
   Commitlint,
   Eslint,
+  FolderPurpleCode,
   FolderUtils,
   FolderVSCode,
   Js,
@@ -108,24 +108,24 @@ export const itemsAccordion = [
 }`,
   },
   {
-    value: "lib",
+    value: "index-css",
+    icon: <FolderPurpleCode className="size-5" />,
+    name: "styles/index.css",
+    libs: NO_INSTALLATION_PACKAGE,
+    content: `@utility ctn {
+  @apply relative mx-auto;
+}`,
+  },
+  {
+    value: "utils-cn",
     icon: <FolderUtils className="size-5" />,
-    name: "lib/utils.ts",
+    name: "utils/cn.ts",
     libs: `npm install clsx tailwind-merge`,
     content: `import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
-}`,
-  },
-  {
-    value: "index-css",
-    icon: <BracketsPurple className="size-5" />,
-    name: "src/index.css",
-    libs: NO_INSTALLATION_PACKAGE,
-    content: `@utility ctn {
-  @apply relative mx-auto;
 }`,
   },
   {

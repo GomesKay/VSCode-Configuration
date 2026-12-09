@@ -5,7 +5,7 @@ import type { Dispatch, SetStateAction } from "react"
 import { Tree, TreeItem, TreeItemLabel } from "@/components/reui/tree"
 import type { Item } from "@/data/items"
 import { items } from "@/data/items"
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/cn"
 
 interface FileTreeProps {
   selectedItemId: string | null

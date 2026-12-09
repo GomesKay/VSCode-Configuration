@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/accordion"
 import { itemsAccordion } from "@/data/accordion-items"
 import { useTheme } from "@/hooks/useTheme"
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/cn"
 
 import { CopyIcon } from "../copyIcon"
 import { DialogPackage } from "../dialogPackage"

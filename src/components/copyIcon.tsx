@@ -1,7 +1,7 @@
 import { Check, Copy } from "lucide-react"
 
 import { useCopy } from "@/hooks/useCopy"
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/cn"
 
 interface CopyIconProps {
   content: string

@@ -7,7 +7,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog"
 import type { Item } from "@/data/items"
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/cn"
 
 import { CopyIcon } from "./copyIcon"
 

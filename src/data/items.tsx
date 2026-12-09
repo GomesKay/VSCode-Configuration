@@ -4,6 +4,7 @@ import {
   Commitlint,
   Eslint,
   FolderOrangeCode,
+  FolderPurpleCode,
   FolderUtils,
   FolderVSCode,
   Js,
@@ -129,24 +130,13 @@ export const items: Record<string, Item> = {
   },
   src: {
     name: "src",
-    children: ["lib", "index.css"],
+    children: ["styles", "utils"],
     icon: <FolderOrangeCode className="size-5" />,
   },
-  lib: {
-    name: "lib",
-    children: ["utils.ts"],
-    icon: <FolderUtils className="size-5" />,
-  },
-  "utils.ts": {
-    name: "utils.ts",
-    icon: <TypeScript className="size-5" />,
-    libs: `npm install clsx tailwind-merge`,
-    content: `import { clsx, type ClassValue } from "clsx"
-import { twMerge } from "tailwind-merge"
-
-export function cn(...inputs: ClassValue[]) {
-  return twMerge(clsx(inputs))
-}`,
+  styles: {
+    name: "styles",
+    children: ["index.css"],
+    icon: <FolderPurpleCode className="size-5" />,
   },
   "index.css": {
     name: "index.css",
@@ -154,6 +144,22 @@ export function cn(...inputs: ClassValue[]) {
     libs: NO_INSTALLATION_PACKAGE,
     content: `@utility ctn {
   @apply relative mx-auto;
+}`,
+  },
+  utils: {
+    name: "utils",
+    children: ["cn.ts"],
+    icon: <FolderUtils className="size-5" />,
+  },
+  "cn.ts": {
+    name: "cn.ts",
+    icon: <TypeScript className="size-5" />,
+    libs: `npm install clsx tailwind-merge`,
+    content: `import { clsx, type ClassValue } from "clsx"
+import { twMerge } from "tailwind-merge"
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs))
 }`,
   },
   package: {

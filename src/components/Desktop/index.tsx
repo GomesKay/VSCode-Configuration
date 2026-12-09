@@ -13,7 +13,7 @@ import { useState } from "react"
 import { FileTree } from "@/components/fileTree"
 import { items } from "@/data/items"
 import { useTheme } from "@/hooks/useTheme"
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/cn"
 
 import { CopyIcon } from "../copyIcon"
 import { DialogPackage } from "../dialogPackage"

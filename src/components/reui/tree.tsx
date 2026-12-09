@@ -4,7 +4,7 @@ import type { ItemInstance } from "@headless-tree/core"
 import { ChevronDownIcon, MinusIcon, PlusIcon } from "lucide-react"
 import { createContext, useContext } from "react"
 
-import { cn } from "@/lib/utils"
+import { cn } from "@/utils/cn"
 
 type ToggleIconType = "chevron" | "plus-minus"
 
